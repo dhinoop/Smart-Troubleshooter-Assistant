@@ -1,0 +1,94 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pyc
+*.egg-info/
+.env
+.venv
+env/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# ----------------------------
+# Streamlit
+# ----------------------------
+.streamlit/secrets.toml
+.streamlit/config.toml
+.streamlit/cache/
+.streamlit/static/
+
+# ----------------------------
+# Logs and temp files
+# ----------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Jupyter / Azure ML
+# ----------------------------
+*.ipynb_checkpoints
+*.azureml/
+azureml-logs/
+local_run/
+outputs/
+*.jsonl
+*.csv
+*.tsv
+*.npy
+*.pt
+*.h5
+
+# ----------------------------
+# Build / Package
+# ----------------------------
+build/
+dist/
+*.egg
+*.manifest
+*.spec
+
+# ----------------------------
+# Credentials / Keys
+# ----------------------------
+*.key
+*.pem
+*.crt
+*.token
+token.json
+secrets.json
+
+# ----------------------------
+# VS Code / IDE
+# ----------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# ----------------------------
+# System / OS
+# ----------------------------
+Desktop.ini
+$RECYCLE.BIN/
+
+# ----------------------------
+# Git / Misc
+# ----------------------------
+.gitignore
+README.md
+
+# ----------------------------
+# Optional: Large Models or Data
+# ----------------------------
+/models/
+/data/
+/notebooks/
