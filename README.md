@@ -44,7 +44,7 @@ smart_troubleshooter/
 - Navigate to **Compute → Compute Instances → + New**
 - Choose VM type (e.g., `Standard_D2d_v5`) and **start** it  
 
-📸 *Screenshot:* `screenshots/azure_ml_compute_instance.png`
+📸 *Screenshot:* (screenshots/azure_ml_compute_instance.png)
 
 ---
 
@@ -53,7 +53,7 @@ smart_troubleshooter/
 - From your compute instance, click **“JupyterLab”** under *Applications*  
 - This opens your development environment  
 
-📸 *Screenshot:* `screenshots/open_jupyterlab.png`
+📸 *Screenshot:* (screenshots/open_jupyterlab.png)
 
 ---
 
@@ -62,11 +62,11 @@ smart_troubleshooter/
 Inside JupyterLab, create a folder named `smart_troubleshooter` and add the following files:
 
 #### **app.py**
-`screenshots/app.png`
+(screenshots/app.png)
 
-`screenshots/json.png`
+(screenshots/json.png)
 
-`screenshots/jsonc.png`
+(screenshots/jsonc.png)
 
 
 ### **4️⃣ Install Dependencies**
@@ -84,7 +84,7 @@ Start the Streamlit server:
 streamlit run app.py 
 ```
 
-📸 *Screenshot:* `screenshots/terminal.png`
+📸 *Screenshot:* (screenshots/terminal.png)
 
 ---
 
@@ -94,7 +94,7 @@ Once running, access the app via:
 - **Azure ML Applications** → `Streamlit` link, or  
 - External URL via **ngrok / Azure public endpoint**
 
-📸 *Screenshot:* `screenshots/streamlit_ui.png`
+📸 *Screenshot:* (screenshots/streamlit_ui.png)
 
 ---
 
@@ -134,7 +134,7 @@ Once running, access the app via:
 **Response:**  
 > “Restart your router and check your connection settings.”
 
-📸 *Screenshot:* `screenshots/demo_app_output.png`
+📸 *Screenshot:* (screenshots/demo_app_output.png)
 
 ---
 

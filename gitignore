@@ -6,7 +6,6 @@ __pycache__/
 *.pyo
 *.pyd
 *.pkl
-*.pyc
 *.egg-info/
 .env
 .venv
@@ -36,7 +35,6 @@ Thumbs.db
 # ----------------------------
 # Jupyter / Azure ML
 # ----------------------------
-*.ipynb_checkpoints
 *.azureml/
 azureml-logs/
 local_run/
@@ -79,12 +77,6 @@ secrets.json
 # ----------------------------
 Desktop.ini
 $RECYCLE.BIN/
-
-# ----------------------------
-# Git / Misc
-# ----------------------------
-.gitignore
-README.md
 
 # ----------------------------
 # Optional: Large Models or Data
